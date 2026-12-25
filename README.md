@@ -1,4 +1,6 @@
-# auth-log-sentinel
+# Auth Log Sentinel: SSH Attack Detection
+
+[![tests](https://github.com/marwa20001/auth-log-sentinel/actions/workflows/tests.yml/badge.svg)](https://github.com/marwa20001/auth-log-sentinel/actions/workflows/tests.yml)
 
 A small security tool that reads SSH authentication logs and reports attacks: **brute force, username enumeration and password spraying, distributed (botnet) attacks on one account, and successful logins that follow a burst of failures**. It produces a terminal summary, JSON for other tools, a self-contained HTML report, and a reviewed block list.
 
