@@ -1,0 +1,299 @@
+{
+  "stats": {
+    "events": 721,
+    "by_kind": {
+      "break_in": 85,
+      "invalid_user": 113,
+      "failed": 522,
+      "accepted": 1
+    },
+    "distinct_source_ips": 25,
+    "first": "2026-12-10T06:55:46",
+    "last": "2026-12-10T11:04:45",
+    "top_failed_users": [
+      [
+        "root",
+        368
+      ],
+      [
+        "admin",
+        45
+      ],
+      [
+        "support",
+        6
+      ],
+      [
+        "oracle",
+        6
+      ],
+      [
+        "uucp",
+        5
+      ],
+      [
+        "test",
+        5
+      ],
+      [
+        "0",
+        4
+      ],
+      [
+        "user",
+        4
+      ],
+      [
+        "inspur",
+        3
+      ],
+      [
+        "1234",
+        3
+      ]
+    ]
+  },
+  "findings": [
+    {
+      "rule": "distributed_attack",
+      "severity": "high",
+      "ip": "10 addresses",
+      "first_seen": "2026-12-10T07:13:43",
+      "last_seen": "2026-12-10T11:04:43",
+      "summary": "account 'root' targeted from 10 addresses",
+      "users": [
+        "root"
+      ],
+      "count": 368
+    },
+    {
+      "rule": "brute_force",
+      "severity": "high",
+      "ip": "183.62.140.253",
+      "first_seen": "2026-12-10T10:54:29",
+      "last_seen": "2026-12-10T11:04:27",
+      "summary": "279 failed logins in 10 min",
+      "users": [
+        "123",
+        "123456",
+        "boot",
+        "dff",
+        "git",
+        "oracle",
+        "root",
+        "test",
+        "ubuntu",
+        "zhangyan"
+      ],
+      "count": 279
+    },
+    {
+      "rule": "brute_force",
+      "severity": "high",
+      "ip": "187.141.143.180",
+      "first_seen": "2026-12-10T09:12:48",
+      "last_seen": "2026-12-10T09:20:02",
+      "summary": "80 failed logins in 10 min",
+      "users": [
+        "abc",
+        "bssh",
+        "butter",
+        "cyrus",
+        "deploy",
+        "eoor",
+        "ftp",
+        "ghost",
+        "git",
+        "ingrid",
+        "jay",
+        "magnos",
+        "mysql",
+        "nagios",
+        "nagios1",
+        "oracle",
+        "oralce",
+        "postgres",
+        "postgres1",
+        "redhat"
+      ],
+      "count": 80
+    },
+    {
+      "rule": "brute_force",
+      "severity": "high",
+      "ip": "103.99.0.122",
+      "first_seen": "2026-12-10T09:11:21",
+      "last_seen": "2026-12-10T09:12:44",
+      "summary": "30 failed logins in 10 min",
+      "users": [
+        "1234",
+        "Management",
+        "PlcmSpIp",
+        "admin",
+        "anonymous",
+        "cisco",
+        "ftp",
+        "ftpuser",
+        "guest",
+        "monitor",
+        "operator",
+        "pi",
+        "root",
+        "sshd",
+        "support",
+        "test",
+        "ubnt",
+        "user",
+        "uucp"
+      ],
+      "count": 30
+    },
+    {
+      "rule": "brute_force",
+      "severity": "high",
+      "ip": "112.95.230.3",
+      "first_seen": "2026-12-10T07:27:52",
+      "last_seen": "2026-12-10T07:28:51",
+      "summary": "26 failed logins in 10 min",
+      "users": [
+        "pgadmin",
+        "root",
+        "utsims"
+      ],
+      "count": 26
+    },
+    {
+      "rule": "brute_force",
+      "severity": "high",
+      "ip": "5.188.10.180",
+      "first_seen": "2026-12-10T08:24:35",
+      "last_seen": "2026-12-10T08:26:24",
+      "summary": "20 failed logins in 10 min",
+      "users": [
+        "0",
+        "0101",
+        "1234",
+        "admin",
+        "default",
+        "ftp",
+        "guest"
+      ],
+      "count": 20
+    },
+    {
+      "rule": "brute_force",
+      "severity": "high",
+      "ip": "185.190.58.151",
+      "first_seen": "2026-12-10T09:07:23",
+      "last_seen": "2026-12-10T09:12:59",
+      "summary": "18 failed logins in 10 min",
+      "users": [
+        "0",
+        "123",
+        "admin",
+        "api"
+      ],
+      "count": 18
+    },
+    {
+      "rule": "username_enumeration_or_spray",
+      "severity": "medium",
+      "ip": "183.62.140.253",
+      "first_seen": "2026-12-10T10:54:27",
+      "last_seen": "2026-12-10T11:04:43",
+      "summary": "10 distinct usernames tried",
+      "users": [
+        "123",
+        "123456",
+        "boot",
+        "dff",
+        "git",
+        "oracle",
+        "root",
+        "test",
+        "ubuntu",
+        "zhangyan"
+      ],
+      "count": 295
+    },
+    {
+      "rule": "username_enumeration_or_spray",
+      "severity": "medium",
+      "ip": "187.141.143.180",
+      "first_seen": "2026-12-10T09:12:48",
+      "last_seen": "2026-12-10T09:20:02",
+      "summary": "28 distinct usernames tried",
+      "users": [
+        "abc",
+        "bssh",
+        "butter",
+        "cyrus",
+        "deploy",
+        "eoor",
+        "ftp",
+        "ghost",
+        "git",
+        "ingrid",
+        "jay",
+        "magnos",
+        "mysql",
+        "nagios",
+        "nagios1",
+        "oracle",
+        "oralce",
+        "postgres",
+        "postgres1",
+        "redhat"
+      ],
+      "count": 109
+    },
+    {
+      "rule": "username_enumeration_or_spray",
+      "severity": "medium",
+      "ip": "103.99.0.122",
+      "first_seen": "2026-12-10T09:11:20",
+      "last_seen": "2026-12-10T11:04:45",
+      "summary": "19 distinct usernames tried",
+      "users": [
+        "1234",
+        "Management",
+        "PlcmSpIp",
+        "admin",
+        "anonymous",
+        "cisco",
+        "ftp",
+        "ftpuser",
+        "guest",
+        "monitor",
+        "operator",
+        "pi",
+        "root",
+        "sshd",
+        "support",
+        "test",
+        "ubnt",
+        "user",
+        "uucp"
+      ],
+      "count": 81
+    },
+    {
+      "rule": "username_enumeration_or_spray",
+      "severity": "medium",
+      "ip": "5.188.10.180",
+      "first_seen": "2026-12-10T08:24:32",
+      "last_seen": "2026-12-10T08:26:24",
+      "summary": "7 distinct usernames tried",
+      "users": [
+        "0",
+        "0101",
+        "1234",
+        "admin",
+        "default",
+        "ftp",
+        "guest"
+      ],
+      "count": 29
+    }
+  ]
+}

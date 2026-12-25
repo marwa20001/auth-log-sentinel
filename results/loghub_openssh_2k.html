@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>SSH authentication report</title>
+<style>body{font-family:system-ui,sans-serif;margin:2rem;color:#222}table{border-collapse:collapse;width:100%}
+td,th{border-bottom:1px solid #ddd;padding:.4rem .6rem;text-align:left;font-size:.9rem}th{background:#f4f4f4}</style>
+</head><body>
+<h1>SSH authentication report</h1>
+<p>721 events from 25 addresses, 2026-12-10 06:55:46 to 2026-12-10 11:04:45.</p>
+<h2>Findings (11)</h2>
+<table><tr><th>Severity</th><th>Rule</th><th>Source</th><th>Summary</th><th>Users</th><th>First seen</th></tr>
+<tr><td style='color:#d35400;font-weight:600'>high</td><td>distributed_attack</td><td>10 addresses</td><td>account &#x27;root&#x27; targeted from 10 addresses</td><td>root</td><td>2026-12-10 07:13</td></tr>
+<tr><td style='color:#d35400;font-weight:600'>high</td><td>brute_force</td><td>183.62.140.253</td><td>279 failed logins in 10 min</td><td>123, 123456, boot, dff, git, oracle, root, test</td><td>2026-12-10 10:54</td></tr>
+<tr><td style='color:#d35400;font-weight:600'>high</td><td>brute_force</td><td>187.141.143.180</td><td>80 failed logins in 10 min</td><td>abc, bssh, butter, cyrus, deploy, eoor, ftp, ghost</td><td>2026-12-10 09:12</td></tr>
+<tr><td style='color:#d35400;font-weight:600'>high</td><td>brute_force</td><td>103.99.0.122</td><td>30 failed logins in 10 min</td><td>1234, Management, PlcmSpIp, admin, anonymous, cisco, ftp, ftpuser</td><td>2026-12-10 09:11</td></tr>
+<tr><td style='color:#d35400;font-weight:600'>high</td><td>brute_force</td><td>112.95.230.3</td><td>26 failed logins in 10 min</td><td>pgadmin, root, utsims</td><td>2026-12-10 07:27</td></tr>
+<tr><td style='color:#d35400;font-weight:600'>high</td><td>brute_force</td><td>5.188.10.180</td><td>20 failed logins in 10 min</td><td>0, 0101, 1234, admin, default, ftp, guest</td><td>2026-12-10 08:24</td></tr>
+<tr><td style='color:#d35400;font-weight:600'>high</td><td>brute_force</td><td>185.190.58.151</td><td>18 failed logins in 10 min</td><td>0, 123, admin, api</td><td>2026-12-10 09:07</td></tr>
+<tr><td style='color:#b7950b;font-weight:600'>medium</td><td>username_enumeration_or_spray</td><td>183.62.140.253</td><td>10 distinct usernames tried</td><td>123, 123456, boot, dff, git, oracle, root, test</td><td>2026-12-10 10:54</td></tr>
+<tr><td style='color:#b7950b;font-weight:600'>medium</td><td>username_enumeration_or_spray</td><td>187.141.143.180</td><td>28 distinct usernames tried</td><td>abc, bssh, butter, cyrus, deploy, eoor, ftp, ghost</td><td>2026-12-10 09:12</td></tr>
+<tr><td style='color:#b7950b;font-weight:600'>medium</td><td>username_enumeration_or_spray</td><td>103.99.0.122</td><td>19 distinct usernames tried</td><td>1234, Management, PlcmSpIp, admin, anonymous, cisco, ftp, ftpuser</td><td>2026-12-10 09:11</td></tr>
+<tr><td style='color:#b7950b;font-weight:600'>medium</td><td>username_enumeration_or_spray</td><td>5.188.10.180</td><td>7 distinct usernames tried</td><td>0, 0101, 1234, admin, default, ftp, guest</td><td>2026-12-10 08:24</td></tr>
+</table></body></html>
+
