@@ -53,7 +53,7 @@ most targeted usernames: root (368), admin (45), support (6), oracle (6), uucp (
   [MEDIUM  ] username_enumeration_or_spray  187.141.143.180    28 distinct usernames tried
 ```
 
-Over four hours, 99.9% of authentication events were hostile; `root` received 368 of 522 password failures. The single successful login came from an address with no prior failures, so it was correctly not flagged. The log has no ground-truth labels, so this shows what the rules surface rather than a measured accuracy.
+Over four hours, 720 of the 721 parsed events were failures, invalid usernames or break-in warnings; `root` received 368 of 522 failed logins. The single successful login came from an address with no prior failures, so it was correctly not flagged. The log has no ground-truth labels, so this shows what the rules surface rather than a measured accuracy.
 
 Full outputs: [`results/loghub_openssh_2k.json`](results/loghub_openssh_2k.json) and [`results/loghub_openssh_2k.html`](results/loghub_openssh_2k.html).
 
