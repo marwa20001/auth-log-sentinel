@@ -22,6 +22,10 @@ def test_parse_variants():
     assert (e.kind, e.user, e.method) == ("accepted", "alice", "publickey")
     e = parse_line("2026-12-25T10:00:01.5+03:00 h sshd[7]: Invalid user oracle from 203.0.113.9 port 4444")
     assert e.kind == "invalid_user" and e.ts == datetime(2026, 12, 25, 10, 0, 1, 500000)
+    e = parse_line("2026-12-25T10:00:01Z h sshd[7]: Invalid user x from 1.2.3.4")
+    assert e.ts == datetime(2026, 12, 25, 10, 0, 1)
+    e = parse_line("2026-12-25T10:00:01.123456789+0300 h sshd[7]: Invalid user x from 1.2.3.4")
+    assert e.ts == datetime(2026, 12, 25, 10, 0, 1, 123456)
     e = parse_line("Dec 10 06:55:46 LabSZ sshd[1]: reverse mapping checking getaddrinfo for x.example [1.2.3.4] failed - POSSIBLE BREAK-IN ATTEMPT!")
     assert e.kind == "break_in" and e.ip == "1.2.3.4"
     e = parse_line("Mar  5 02:00:00 h sshd[1]: Failed password for root from 2001:db8::1 port 22 ssh2")

@@ -33,6 +33,21 @@ class Event:
     host: str = ""
 
 
+def _parse_iso(raw: str) -> datetime:
+    """RFC 3339 timestamp to a naive local datetime.
+
+    Python 3.10's ``fromisoformat`` only accepts 3 or 6 fractional digits and
+    no ``Z``, so the fraction is padded to microseconds first.
+    """
+    raw = raw.replace("Z", "+00:00")
+    m = re.match(r"^(.*T\d\d:\d\d:\d\d)(?:\.(\d+))?(.*)$", raw)
+    frac = (m.group(2) or "0")[:6].ljust(6, "0")
+    tz = m.group(3)
+    if tz and ":" not in tz:  # +0300 -> +03:00
+        tz = tz[:3] + ":" + tz[3:]
+    return datetime.fromisoformat(f"{m.group(1)}.{frac}{tz}").replace(tzinfo=None)
+
+
 def parse_line(line: str, year: int = 2026) -> Event | None:
     line = line.rstrip("\n")
     m = SYSLOG.match(line)
@@ -42,7 +57,7 @@ def parse_line(line: str, year: int = 2026) -> Event | None:
         m = ISO.match(line)
         if not m:
             return None
-        ts = datetime.fromisoformat(m["ts"].replace("Z", "+00:00")).replace(tzinfo=None)
+        ts = _parse_iso(m["ts"])
     msg = m["msg"]
     for kind, pat in PATTERNS:
         p = pat.match(msg)
