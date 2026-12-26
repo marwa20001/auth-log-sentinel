@@ -73,6 +73,10 @@ Tests cover every message format, the year rollover, each rule on a constructed 
 * Disable direct root login (`PermitRootLogin no`).
 * Rate-limit with `fail2ban` or firewall rules, using the block list as input after review.
 
+## Data credit
+
+The sample log comes from LogHub (Zhu, He, He, Liu and Lyu, *Loghub: A Large Collection of System Log Datasets for AI-driven Log Analytics*, ISSRE 2023; https://github.com/logpai/loghub). LogHub's licence makes its datasets freely available for research or academic work, and asks that any use refer to the repository and cite the paper. The log is not committed here; the files in `results/` are the tool's output on it, so they contain addresses and usernames that appear in that public sample.
+
 ## License
 
-MIT
+MIT (the code in this repository).
